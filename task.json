@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1001,
+        "title": "first task",
+        "description": "this is my first task",
+        "status": "pending",
+        "priority": "high"
+    },
+    {
+        "id": 1002,
+        "title": "second task",
+        "description": "this is my second task",
+        "status": "completed",
+        "priority": "high"
+    },
+    {
+        "id": 1003,
+        "title": "frontend testing",
+        "description": "this task is for testing frontend right now",
+        "status": "completed",
+        "priority": "low"
+    }
+]
